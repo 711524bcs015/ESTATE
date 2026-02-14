@@ -1,0 +1,150 @@
+/* Root */
+.home-root {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #1e40af, #020617);
+  color: white;
+  font-family: "Inter", sans-serif;
+}
+
+/* Glass Navbar */
+.glass-nav {
+  height: 70px;
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  backdrop-filter: blur(12px);
+  background: rgba(255,255,255,0.08);
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.brand span {
+  margin-left: 6px;
+}
+
+/* Nav Buttons */
+.nav-actions a {
+  margin-left: 14px;
+  text-decoration: none;
+}
+
+.nav-btn {
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-btn.ghost {
+  border: 1px solid rgba(255,255,255,0.4);
+  color: white;
+}
+
+.nav-btn.ghost:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.nav-btn.solid {
+  background: #2563eb;
+  color: white;
+}
+
+.nav-btn.solid:hover {
+  background: #1d4ed8;
+}
+
+/* Hero */
+.hero-zone {
+  text-align: center;
+  padding: 100px 20px 80px;
+}
+
+.hero-zone h1 {
+  font-size: 52px;
+  line-height: 1.2;
+}
+
+.hero-zone h1 span {
+  color: #60a5fa;
+}
+
+.hero-zone p {
+  margin-top: 18px;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* Role Cards */
+.role-cards {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.role-card {
+  width: 300px;
+  padding: 30px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: 0.4s;
+}
+
+.role-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.role-card p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.role-card span {
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #93c5fd;
+}
+
+.role-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  background: rgba(255,255,255,0.15);
+}
+
+.role-card.buyer:hover {
+  box-shadow: 0 0 40px rgba(59,130,246,0.5);
+}
+
+.role-card.seller:hover {
+  box-shadow: 0 0 40px rgba(34,197,94,0.5);
+}
+
+/* Trust strip */
+.trust-strip {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 30px;
+  background: rgba(255,255,255,0.05);
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+  opacity: 0.7;
+}

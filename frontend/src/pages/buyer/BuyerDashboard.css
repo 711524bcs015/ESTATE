@@ -1,0 +1,42 @@
+.payment-page {
+  min-height: 100vh;
+  background: #eef2f5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.payment-heading {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.payment-card {
+  background: white;
+  padding: 30px;
+  width: 360px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.payment-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: green;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.pay-btn:hover {
+  background: darkgreen;
+}
